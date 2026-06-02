@@ -1,3 +1,4 @@
-input(print("how old are you: "))
+print ("whats")
+
 
 
